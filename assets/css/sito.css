@@ -284,3 +284,18 @@ p { font-size: 17px; line-height: 1.75; }
 .piede .fondo ul { display: flex; gap: 20px; flex-wrap: wrap; }
 .back-to-top { background-color: var(--theme); color: var(--white); }
 @media (max-width: 767px) { .section-title { margin-bottom: 24px; } .section-title.mb-0 { margin-bottom: 0 !important; } }
+
+/* ── App Eticonomia: QR e collegamenti agli store (piede di ogni pagina e sezione #app) ── */
+.app-scarica { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 20px; }
+.app-scarica a {
+  display: flex; align-items: center; gap: 14px; padding: 12px 20px 12px 12px; min-width: 235px;
+  border: var(--border); border-radius: 14px; color: var(--header); font-weight: 600;
+}
+.app-scarica a:hover { border-color: var(--theme); color: var(--theme); }
+.app-scarica img { width: 96px; height: 96px; background: #fff; border-radius: 8px; image-rendering: pixelated; }
+.app-scarica small { display: block; font-size: 13px; font-weight: 400; opacity: .75; }
+.app-nota { font-size: 14px; margin-top: 12px; }
+.piede-app { margin-top: 44px; }
+.piede-app .app-scarica a { color: var(--white); border-color: rgba(220, 202, 166, .3); }
+.piede-app .app-scarica a:hover { border-color: var(--beige); color: var(--beige); }
+.piede .piede-app .app-nota { font-size: 14px; }
